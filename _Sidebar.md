@@ -1,1 +1,1 @@
-[Good References](Some-Good-Reference.md)
+[Good References](https://github.com/hsiaoyi0504/hsiaoyi0504.github.io/wiki/Some-Good-Reference)
